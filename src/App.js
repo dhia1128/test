@@ -1,25 +1,21 @@
-import logo from './logo.svg';
+import React from 'react';
 import './App.css';
+import UsersList from './components/UsersList';
+import DataUpload from './components/DataUpload';
+import PlotDisplay from './components/PlotDisplay';
 
 function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+        <h1>Users</h1>
+        <UsersList />
+        <hr style={{ margin: '30px 0' }} />
+        <DataUpload />
+        <hr style={{ margin: '30px 0' }} />
+        <PlotDisplay />
       </header>
     </div>
   );
 }
-
 export default App;
